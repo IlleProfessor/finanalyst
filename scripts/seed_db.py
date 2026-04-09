@@ -17,7 +17,7 @@ from app.core.security import hash_password
 from app.db.base import Base
 from app.models.user import User
 from app.models.watchlist import Watchlist, WatchlistSymbol
-
+# test
 engine = create_engine(settings.sync_database_url)
 Base.metadata.create_all(engine)
 Session = sessionmaker(bind=engine)
