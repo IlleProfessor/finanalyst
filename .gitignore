@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+mlflow/
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+*.local
+frontend/.env
+frontend/.env.local
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Docker
+*.override.yml
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+!ml/notebooks/**/*.ipynb
+
+# Model artifacts (use object storage)
+*.pkl
+*.joblib
+*.bin
+*.pt
+*.h5
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+htmlcov/
+coverage.xml
